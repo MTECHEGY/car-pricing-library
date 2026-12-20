@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">M-Tech</string>
+    <string name="app_subtitle">فحص وبرمجة السيارات</string>
+    <string name="action_save_html">حفظ الملف</string>
+    <string name="action_share_html">مشاركة</string>
+    <string name="action_reload">إعادة تحميل</string>
+    <string name="save_html_desc">حفظ ملف mtech.html على الهاتف أو جوجل درايف</string>
+    <string name="share_html_desc">مشاركة ملف mtech.html عبر واتساب أو التطبيقات</string>
+    <string name="reload_desc">إعادة تحميل صفحة الفحص</string>
+    <string name="msg_saved_ok">تم حفظ mtech.html بنجاح</string>
+    <string name="msg_saved_fail">تعذّر حفظ الملف، جرّب المشاركة</string>
+    <string name="msg_share_fail">تعذّر فتح نافذة المشاركة</string>
+    <string name="msg_export_pdf_ok">تم حفظ التقرير بنجاح</string>
+    <string name="msg_loading">جارٍ تحميل نظام M-Tech…</string>
+    <string name="share_chooser_title">مشاركة ملف M-Tech HTML</string>
+    <string name="share_pdf_chooser_title">مشاركة تقرير M-Tech PDF</string>
+</resources>

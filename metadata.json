@@ -1,0 +1,6 @@
+{
+  "name": "M-Tech",
+  "description": "تطبيق أم تك لفحص وبرمجة السيارات بالكمبيوتر مع حفظ ومشاركة ملف التقرير HTML",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
